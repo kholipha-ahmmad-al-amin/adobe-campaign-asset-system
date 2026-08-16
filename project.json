@@ -1,0 +1,14 @@
+{
+  "name": "adobe-campaign-asset-system",
+  "title": "Adobe Campaign Asset System",
+  "niche": "campaign asset naming and handoff system",
+  "target_user": "creative teams",
+  "primary_skill": "Adobe Creative Suite workflow",
+  "secondary_skills": "brand consistency, metadata, export",
+  "stack": "Adobe Creative Suite, SVG, JSON",
+  "kind": "design",
+  "workflow": "Define reusable asset variants and export naming metadata.",
+  "expected_output": "Asset board, SVG previews, and handoff manifest.",
+  "logic": "adobe",
+  "language": ""
+}
